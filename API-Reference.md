@@ -1,8 +1,6 @@
 # API Reference
 **Disclaimer: All information here was collected from ChatterPy as of release `0e407e0666e8359396548fd86504fa1c06058f1a` (before v0.1.0-pre!).** Things may have changed since then (it's a pre-release, what do you expect?). The only *reliable* way to find out the API for certain is to check the code, however every effort's been made to update it for your convenience.
 
-If you actually want the function hooks, scroll right down!
-
 ## chatterconf Files
 ChatterPy plugins require two configuration files. This approach means that core plugin-related data (that users won't touch, like the module name) goes in the .yapsy-plugin file, whereas useful configuration that your plugin provides goes in .chatterconf files.
 
@@ -55,3 +53,23 @@ These are relatively simple to use.
 The important things to remember are:
 - Name must be unique, or things will go wrong badly (behaviour isn't predictable if you do this, it just depends whether your module is loaded last or first)
 - Module must be the name of your code file (without the .py)
+
+## Function Hooks
+In your plugin's code, if you want to respond to a certain event (e.g. a !message), you just need to add that particular function to your code, and ChatterPy will run it when needed. If you don't care about an event, you don't need to do anything; if ChatterPy can't find the right hook, it'll just skip your plugin for that event.
+
+### `plugin_loaded(self)`
+This is called when your plugin is being loaded. 
+
+### `privmsg(self, user, channel, msg)`
+This is called when a message is sent to any channel your bot is in, or a PM. If it's a PM, the channel will be the same as the bot's nick (accessible via manager.app.nickname). 
+
+**Pitfall**: `user` will be in the nick!user@host format. If you just want the nick, just do:
+
+user = user.split("!")[0]
+
+### `botmsg(self, user, channel, task, args)`
+This is called when anyone send a message containing `!message`, or something in this format. `task` will be the `!message` section, with the exclamation mark removed. args will contain anything after this. **It may be empty!**
+
+**Pitfall**: privmsg will *also* be called before this is called if the message contains `!`. Be aware of this.
+
+### `joined(self, channel)`
