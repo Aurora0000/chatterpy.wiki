@@ -40,6 +40,7 @@ Here's an explanation of each element:
 
 ## yapsy-plugin Files
 These are relatively simple to use.
+
     [Core]
     Name = Example
     Module = example
