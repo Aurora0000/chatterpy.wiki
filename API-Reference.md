@@ -37,3 +37,18 @@ Here's an explanation of each element:
         }
     }
 - "Task"-level entries **must** contain another dictionary. They cannot contain help commands directly!
+
+## yapsy-plugin Files
+These are relatively simple to use.
+    [Core]
+    Name = Example
+    Module = example
+
+    [Documentation]
+    Author = You
+    Version = 0.1
+    Website = https://int0x10.com
+    Description = Whatever
+The important things to remember are:
+- Name must be unique, or things will go wrong badly (behaviour isn't predictable if you do this, it just depends whether your module is loaded last or first)
+- Module must be the name of your code file (without the .py)
