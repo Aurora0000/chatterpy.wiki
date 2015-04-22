@@ -13,6 +13,7 @@ ChatterPy .chatterconf files use JSON formatting. It's pretty human readable, bu
             "otherValue": "whatever"
         }
     }
+
 - Keys must always be strings (enclosed with ""), values can be strings (`"value"`), integers (`1337`), arrays (`[1,2,3]`) or dictionaries (`{"key":"value"}`).
 
 ### Necessary values
