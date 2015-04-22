@@ -4,5 +4,5 @@ Welcome to the ChatterPy wiki! Below, you'll find relevant links to set up, deve
 ## Users
 [[Installing ChatterPy|Installing-ChatterPy]]
 ## Plugin Developers
-[[API Reference|api-ref]]
+[[API Reference|API-Reference]]
 
