@@ -8,11 +8,11 @@ ChatterPy plugins require two configuration files. This approach means that core
 ChatterPy .chatterconf files use JSON formatting. It's pretty human readable, but if you're not acquainted with it, here's a quick overview.
 - JSON is essentially a dictionary (think of Python dictionaries). It has key-value pairs, and these can be nested. For example:
 
-    {
+`    {
         "somethingElse": {
             "otherValue": "whatever"
         }
-    }
+    }`
 
 - Keys must always be strings (enclosed with ""), values can be strings (`"value"`), integers (`1337`), arrays (`[1,2,3]`) or dictionaries (`{"key":"value"}`).
 
