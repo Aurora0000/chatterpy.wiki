@@ -82,3 +82,6 @@ This is called when a user joins a channel that your bot is **already in**.
 
 ### `user_changed_nick(self, old_nick, new_nick)`
 This is called when a user changes their nick and is visible to the bot (e.g. that user was in one of the bot's channels). **Both** `old_nick` and `new_nick` are in the nick!user@host format, for consistency.
+
+### `action(self, user, channel, msg)`
+This is called when a user sends a message with the /me command. `msg` **won't** include anything like `* User`, just the message they sent.
