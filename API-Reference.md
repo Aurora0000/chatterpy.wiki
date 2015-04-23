@@ -78,5 +78,5 @@ This is called when the **bot** joins a channel. It is **not** called if a user 
 ### `user_joined(self, user, channel)`
 This is called when a user joins a channel that your bot is **already in**.
 
-### `user_changed_nick(self, old_nick, new_nick)
+### `user_changed_nick(self, old_nick, new_nick)`
 This is called when a user changes their nick and is visible to the bot (e.g. that user was in one of the bot's channels). **Both** `old_nick` and `new_nick` are in the nick!user@host format, for consistency.
