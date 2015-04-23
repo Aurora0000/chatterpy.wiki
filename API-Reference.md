@@ -58,6 +58,7 @@ The important things to remember are:
 In your plugin's code, if you want to respond to a certain event (e.g. a !message), you just need to add that particular function to your code, and ChatterPy will run it when needed. If you don't care about an event, you don't need to do anything; if ChatterPy can't find the right hook, it'll just skip your plugin for that event.
 
 **Important note:** If a function contains the parameter `user`, assume that it's provided in the form `nick!user@host`. If you want their nickname only, use:
+
     `user = user.split("!")[0]`
 
 ### `plugin_loaded(self)`
@@ -75,3 +76,7 @@ This is called when anyone send a message containing `!message`, or something in
 This is called when the **bot** joins a channel. It is **not** called if a user joins a channel that your bot is in (if you want this, use the hook `user_joined(self, user, channel)`)
 
 ### `user_joined(self, user, channel)`
+This is called when a user joins a channel that your bot is **already in**.
+
+### `user_changed_nick(self, old_nick, new_nick)
+This is called when a user changes their nick and is visible to the bot (e.g. that user was in one of the bot's channels). **Both** `old_nick` and `new_nick` are in the nick!user@host format, for consistency.
