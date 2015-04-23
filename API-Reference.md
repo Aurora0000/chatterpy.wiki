@@ -1,5 +1,6 @@
 # API Reference
 [[Skip to Function Hooks|API-Reference#function-hooks]].
+
 **Disclaimer: All information here was collected from ChatterPy as of release `0e407e0666e8359396548fd86504fa1c06058f1a` (before v0.1.0-pre!).** Things may have changed since then (it's a pre-release, what do you expect?). The only *reliable* way to find out the API for certain is to check the code, however every effort's been made to update it for your convenience.
 
 ## chatterconf Files
