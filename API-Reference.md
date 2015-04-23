@@ -65,7 +65,7 @@ This is called when a message is sent to any channel your bot is in, or a PM. If
 
 **Pitfall**: `user` will be in the nick!user@host format. If you just want the nick, just do:
 
-    user = user.split("!")[0]
+        user = user.split("!")[0]
 
 ### `botmsg(self, user, channel, task, args)`
 This is called when anyone send a message containing `!message`, or something in this format. `task` will be the `!message` section, with the exclamation mark removed. args will contain anything after this. **It may be empty!**
