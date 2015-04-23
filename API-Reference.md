@@ -57,15 +57,14 @@ The important things to remember are:
 ## Function Hooks
 In your plugin's code, if you want to respond to a certain event (e.g. a !message), you just need to add that particular function to your code, and ChatterPy will run it when needed. If you don't care about an event, you don't need to do anything; if ChatterPy can't find the right hook, it'll just skip your plugin for that event.
 
+**Important note:** If a function contains the parameter `user`, assume that it's provided in the form `nick!user@host`. If you want their nickname only, use:
+    `user = user.split("!")[0]`
+
 ### `plugin_loaded(self)`
 This is called when your plugin is being loaded. 
 
 ### `privmsg(self, user, channel, msg)`
 This is called when a message is sent to any channel your bot is in, or a PM. If it's a PM, the channel will be the same as the bot's nick (accessible via manager.app.nickname). 
-
-**Pitfall**: `user` will be in the nick!user@host format. If you just want the nick, just do:
-
-        user = user.split("!")[0]
 
 ### `botmsg(self, user, channel, task, args)`
 This is called when anyone send a message containing `!message`, or something in this format. `task` will be the `!message` section, with the exclamation mark removed. args will contain anything after this. **It may be empty!**
@@ -73,3 +72,6 @@ This is called when anyone send a message containing `!message`, or something in
 **Pitfall**: privmsg will *also* be called before this is called if the message contains `!`. Be aware of this.
 
 ### `joined(self, channel)`
+This is called when the **bot** joins a channel. It is **not** called if a user joins a channel that your bot is in (if you want this, use the hook `user_joined(self, user, channel)`)
+
+### `user_joined(self, user, channel)`
