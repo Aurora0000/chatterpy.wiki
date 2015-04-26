@@ -20,9 +20,7 @@ Optionally (for some default plugins):
     sudo pip install beautifulsoup4
 
 ### Other distributions
-- It's probably easiest to use pip unless your distribution has pre-built packages for twisted etc.
-- Just install the following:
-
+It's probably easiest to use pip unless your distribution has pre-built packages for twisted etc. Just install the following:
 
     pip install twisted pyOpenSSL yapsy feedparser beautifulsoup4
 
