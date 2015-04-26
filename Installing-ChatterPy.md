@@ -5,6 +5,7 @@ Installing ChatterPy should be relatively painless, especially on *nix operating
 
 ## Windows
 - Get [Twisted and its dependencies] (http://twistedmatrix.com/trac/wiki/Downloads).
+- Use pip to get yapsy, feedparser and beautifulsoup (look below and do the same with the Windows command line; Python 2.7.9+ ships with pip by default)
 - Done.
 
 ## Linux
@@ -21,8 +22,7 @@ Optionally (for some default plugins):
 ### Other distributions
 - It's probably easiest to use pip unless your distribution has pre-built packages for twisted etc.
 - Just install the following:
-    pip install twisted
-    pip install pyOpenSSL
+    pip install twisted pyOpenSSL yapsy feedparser beautifulsoup4
 
 You may need to use pyOpenSSL 0.12 if the latest version fails. In this case, use:
     pip install pyOpenSSL==0.12
