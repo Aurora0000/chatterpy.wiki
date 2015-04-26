@@ -14,6 +14,7 @@ Installing ChatterPy should be relatively painless, especially on *nix operating
     sudo pip install yapsy
     git clone https://github.com/Aurora0000/chatterpy.git
 Optionally (for some default plugins):
+
     sudo pip install feedparser
     sudo pip install beautifulsoup4
 
