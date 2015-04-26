@@ -8,6 +8,12 @@ Installing ChatterPy should be relatively painless, especially on *nix operating
 - Done.
 
 ## Linux
+### Debian, Ubuntu and derivatives
+
+    apt-get install python-twisted
+    git clone https://github.com/Aurora0000/chatterpy.git
+
+### Other distributions
 - It's probably easiest to use pip unless your distribution has pre-built packages for twisted etc.
 - Just install the following:
     pip install twisted
