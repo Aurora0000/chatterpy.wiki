@@ -22,6 +22,7 @@ Optionally (for some default plugins):
 ### Other distributions
 - It's probably easiest to use pip unless your distribution has pre-built packages for twisted etc.
 - Just install the following:
+
     pip install twisted pyOpenSSL yapsy feedparser beautifulsoup4
 
 You may need to use pyOpenSSL 0.12 if the latest version fails. In this case, use:
