@@ -70,7 +70,7 @@ This is called when your plugin is being loaded.
 This is called when a message is sent to any channel your bot is in, or a PM. If it's a PM, the channel will be the same as the bot's nick (accessible via manager.app.nickname). 
 
 ### `botmsg(self, user, channel, task, args)`
-This is called when anyone send a message containing `!message`, or something in this format. `task` will be the `!message` section, with the exclamation mark removed. args will contain anything after this. **It may be empty!**
+This is called when anyone send a message containing `!message`, or something in this format. `task` will be the `!message` section, with the exclamation mark removed. `args` will contain anything after this. **It may be empty!**
 
 **Pitfall**: privmsg will *also* be called before this is called if the message contains `!`. Be aware of this.
 
