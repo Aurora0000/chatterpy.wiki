@@ -25,6 +25,7 @@ Optionally (for some default plugins):
     pip install twisted pyOpenSSL yapsy feedparser beautifulsoup4
 
 You may need to use pyOpenSSL 0.12 if the latest version fails. In this case, use:
+
     pip install pyOpenSSL==0.12
 
 If you have any issues in doing this, feel free to drop into #int0x10 on the [IRC chat] (https://int0x10.com/webchat) and ask for Aurora01, where I'll try and help.
