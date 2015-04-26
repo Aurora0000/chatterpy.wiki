@@ -10,8 +10,12 @@ Installing ChatterPy should be relatively painless, especially on *nix operating
 ## Linux
 ### Debian, Ubuntu and derivatives
 
-    apt-get install python-twisted
+    sudo apt-get install python-twisted python-pip
+    sudo pip install yapsy
     git clone https://github.com/Aurora0000/chatterpy.git
+Optionally (for some default plugins):
+    sudo pip install feedparser
+    sudo pip install beautifulsoup4
 
 ### Other distributions
 - It's probably easiest to use pip unless your distribution has pre-built packages for twisted etc.
