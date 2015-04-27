@@ -56,4 +56,12 @@ No available settings.
 
 `"allowedUsers"`: An array of users allowed to load, unload and rehash plugins.
 
-`"disallowedPlugins"`: An array of plugins that can't be unloaded (the `
+`"disallowedPlugins"`: An array of plugins that can't be unloaded (the `Plugin Administration Tool` setting is probably best left there!)
+
+## Quit Plugin (`util/quitPlugin`)
+
+`"allowedUsers"`: An array of users allowed to make the bot quit.
+
+## Version Plugin (`util/versionPlugin`)
+
+No available settings.
