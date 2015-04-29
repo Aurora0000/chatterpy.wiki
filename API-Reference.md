@@ -1,7 +1,7 @@
 # API Reference
 [[Skip to Function Hooks|API-Reference#function-hooks]].
 
-**Disclaimer: All information here was collected from ChatterPy as of release `0e407e0666e8359396548fd86504fa1c06058f1a` (before v0.1.0-pre!).** Things may have changed since then (it's a pre-release, what do you expect?). The only *reliable* way to find out the API for certain is to check the code, however every effort's been made to update it for your convenience.
+**Disclaimer: All information here was collected from ChatterPy as of 0.3.0-pre.** Things may have changed since then (it's a pre-release, what do you expect?). The only *reliable* way to find out the API for certain is to check the code, however every effort's been made to update it for your convenience.
 
 ## chatterconf Files
 ChatterPy plugins require two configuration files. This approach means that core plugin-related data (that users won't touch, like the module name) goes in the .yapsy-plugin file, whereas useful configuration that your plugin provides goes in .chatterconf files.
@@ -85,3 +85,9 @@ This is called when a user changes their nick and is visible to the bot (e.g. th
 
 ### `action(self, user, channel, msg)`
 This is called when a user sends a message with the /me command. `msg` **won't** include anything like `* User`, just the message they sent.
+
+## `on_except(self, record)`
+Called when there's an exception. `record` is a `LogRecord` detailing the error.
+
+## `kicked(self, user, channel, kicker, message)`
+Called when a user is kicked. `user` is `manager.app.nickname` if the bot is kicked.
